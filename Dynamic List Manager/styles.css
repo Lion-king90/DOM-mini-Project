@@ -1,0 +1,48 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  align-items: center;
+}
+.container {
+  width: 350px;
+}
+.input-group {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.edit-btn {
+  color: rgb(82, 170, 133);
+  margin-right: 5px;
+  border-radius: 3px;
+  border: 1px solid rgb(82, 170, 133) ;
+  cursor: pointer;
+}
+.delete-btn {
+  color: rgb(153, 106, 35);
+  cursor: pointer;
+  border: 1px solid rgb(153, 106, 35);
+
+}
