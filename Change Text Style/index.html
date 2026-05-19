@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Text changer </title>
+    <link rel="stylesheet" href="./script.css">
+</head>
+<body>
+
+    <h1>My Text Styler</h1>
+    
+    <!-- Dropdown Controls -->
+    <div class="dropdowns">
+        <div class="menu-group">
+            <label for="font-family">Font Family:</label>
+            <select id="font-family">
+                <option value="Arial, sans-serif">Arial</option>
+                <option value="'Times New Roman', serif">Times New Roman</option>
+                <option value="'Courier New', monospace">Courier New</option>
+                <option value="'Georgia', serif">Georgia</option>
+                <option value="'Trebuchet MS', sans-serif">Trebuchet MS</option>
+            </select>
+        </div>
+
+        <div class="menu-group">
+            <label for="font-size">Font Size:</label>
+            <select id="font-size">
+                <option value="24px">Small (24px)</option>
+                <option value="32px" selected>Medium (32px)</option>
+                <option value="48px">Large (48px)</option>
+                <option value="64px">Extra Large (64px)</option>
+            </select>
+        </div>
+
+        <div class="menu-group">
+            <label for="font-color">Text Color:</label>
+            <select id="font-color">
+                <option value="#333333">Dark Gray</option>
+                <option value="#e74c3c">Red</option>
+                <option value="#3498db">Blue</option>
+                <option value="#2ecc71">Green</option>
+                <option value="#f39c12">Orange</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Preview Area -->
+    <div class="preview-container">
+        <h1 id="target-text">Change my style using the menus above!</h1>
+    </div>
+
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
